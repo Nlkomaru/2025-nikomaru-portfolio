@@ -27,9 +27,8 @@ export default function RootLayout({
                         dark: "dark",
                     }}
                 >
-                    <Scene />
                     {children}
-                    <Footer />
+
                 </ThemeProvider>
             </body>
         </html>
