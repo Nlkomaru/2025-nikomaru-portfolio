@@ -1,0 +1,3 @@
+CF_ACCESS_CLIENT_ID= # → BSM nikomaru: shared/CF_ACCESS_CLIENT_ID / CF Store: shared_CF_ACCESS_CLIENT_ID
+CF_ACCESS_CLIENT_SECRET= # → BSM nikomaru: shared/CF_ACCESS_CLIENT_SECRET / CF Store: shared_CF_ACCESS_CLIENT_SECRET
+R2_PUBLIC_URL=https://s3-slide.nikomaru.dev/
