@@ -31,7 +31,7 @@
     "devDependencies": {
         "@biomejs/biome": "2.0.0",
         "@chromatic-com/storybook": "^4.0.1",
-        "@pandacss/dev": "^0.54.0",
+        "@pandacss/dev": "^2.7.0",
         "@storybook/addon-a11y": "^9.0.12",
         "@storybook/addon-docs": "^9.0.12",
         "@storybook/addon-onboarding": "^9.0.12",
